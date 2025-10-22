@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    tools:context=".MainActivity">
+
+    <!-- Toolbar / Judul Aplikasi -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/purple_700"
+        app:title="🎬 WatchNext"
+        app:titleTextColor="@android:color/white"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+
+    <!-- Scroll keseluruhan konten -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <!-- Header Film Populer -->
+            <TextView
+                android:id="@+id/textFilmPopuler"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Film Populer"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="4dp" />
+
+            <!-- RecyclerView Horizontal -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="220dp"
+                android:overScrollMode="never"
+                android:scrollbars="none" />
+
+            <!-- Header Semua Film -->
+            <TextView
+                android:id="@+id/textSemuaFilm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Semua Film"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="4dp" />
+
+            <!-- RecyclerView Vertical -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerVertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:overScrollMode="never"
+                android:scrollbars="none" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
